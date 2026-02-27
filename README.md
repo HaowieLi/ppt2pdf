@@ -1,6 +1,6 @@
 # ppt2pdf
 
-**ppt2pdf** is a sleek, easy-to-use command-line tool for macOS that converts PowerPoint presentations (`.ppt` and `.pptx`) to PDF.
+**ppt2pdf** is a command-line tool for macOS that converts PowerPoint presentations (`.ppt` and `.pptx`) to PDF.
 
 ---
 
