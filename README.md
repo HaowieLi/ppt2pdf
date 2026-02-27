@@ -4,7 +4,7 @@
 
 ---
 
-## 🌟 Features
+## Features
 
 - Convert a **single PowerPoint file** to PDF.
 - Convert **all **``** and **``** files** in a folder.
@@ -12,7 +12,7 @@
 
 ---
 
-## 🛠 Requirements
+## Requirements
 
 - macOS
 - Python 3
@@ -20,7 +20,7 @@
 
 ---
 
-## ⚡ Installation
+## Installation
 
 1. **Clone the repository:**
 
@@ -43,7 +43,7 @@ sudo mv ppt2pdf /usr/local/bin/
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### Convert a single PowerPoint file:
 
@@ -65,7 +65,7 @@ ppt2pdf
 
 ---
 
-## 📂 Example
+## Example
 
 ```bash
 ppt2pdf ~/Desktop/presentations
@@ -75,7 +75,7 @@ This will convert all `.ppt` and `.pptx` files in `~/Desktop/presentations` to P
 
 ---
 
-## 💡 Notes
+## Notes
 
 - Existing PDF files with the same name will be **overwritten**.
 - The script relies on **Microsoft PowerPoint**. Make sure it is installed and licensed.
@@ -83,7 +83,7 @@ This will convert all `.ppt` and `.pptx` files in `~/Desktop/presentations` to P
 
 ---
 
-## 📝 License
+## License
 
 MIT License – feel free to use, modify, and share.
 
