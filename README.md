@@ -7,7 +7,7 @@
 ## Features
 
 - Convert a **single PowerPoint file** to PDF.
-- Convert **all **``** and **``** files** in a folder.
+- Convert all **PowerPoint files**  in a folder.
 - Keeps the **original filename** for the PDF.
 
 ---
@@ -16,7 +16,7 @@
 
 - macOS
 - Python 3
-- Microsoft PowerPoint installed
+- Microsoft PowerPoint
 
 ---
 
